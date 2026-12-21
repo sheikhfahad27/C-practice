@@ -405,14 +405,14 @@ class Program
         int a = 40;
         int b = 30;
 
-        // bool c = (a > b) && (a < b);
-        // bool d = (a > b) || (a < b);
-
-        bool c = (a > b) && (a > b);
+        bool c = (a > b) && (a < b);
         bool d = (a > b) || (a < b);
 
-        //  bool c = (a < b) && (a < b);git push origin main
-        // bool d = (a > b) || (a > b);git commit -m "Add Gemini AI chatbot"
+        // bool c = (a > b) && (a > b);
+        // bool d = (a > b) || (a < b);
+
+        //  bool c = (a < b) && (a < b);
+        // bool d = (a > b) || (a > b);
        
         Console.WriteLine(c);
         Console.WriteLine(d);
